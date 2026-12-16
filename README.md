@@ -1,14 +1,26 @@
-# TP17 - Architecture Android Multi-Module
+# Android application — TP17 Business App
 
-Ce projet illustre la mise en place d'une architecture Android Multi-Module structurée avec **Kotlin DSL**.
+A multi-module Android project structured around an application module and separate data/domain-related modules. The repository includes a business-oriented app entry point and Android test sources.
 
-## 🏗️ Structure du Projet
+## Repository contents
 
-* **`:app`** : Module d'interface utilisateur (UI, ViewModels, Activities).
-* **`:data`** : Module de gestion des données (Repositories, Data Sources, API/Database).
-* **`:domain`** : Module contenant la logique métier (Business Logic, Use Cases, Models).
+- `app/` — Android application module and `MainActivity`.
+- `data/` — data-layer module.
+- Additional Gradle modules — inspect `settings.gradle` for the complete module list.
+- `app/src/test/` and `app/src/androidTest/` — test source sets.
 
-## 🛠️ Technologies Utilisées
-* **Langage :** Kotlin
-* **Build System :** Gradle (Kotlin DSL `.gradle.kts`)
-* **Architecture :** Clean Architecture Multi-Module
+## Technology stack
+
+Kotlin, Android SDK, Gradle
+
+## Run locally
+
+Open the project in Android Studio, allow Gradle to sync, then run the `app` configuration on an emulator or Android device. Use the Gradle wrapper included in the repository for command-line builds.
+
+## Project context
+
+This repository is part of practical Android development work. The assignment document and current source code are the references for the intended behaviour; no unimplemented features are claimed here.
+
+## Author
+
+Aymen ELYAAKOUBI · [GitHub](https://github.com/Aymen-ELYAAKOUBI)
